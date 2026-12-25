@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products · Sample shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><strong>Sample shop</strong><nav><a href="/">Home</a><a href="products.html" aria-current="page">Products</a><a href="cart.html">Cart <span id="count"></span></a><a href="contact.html">Contact</a></nav></header>
+  <main>
+    <h1>Products</h1>
+    <div class="filters">
+      <label>Search <input id="search" type="search"></label>
+      <label>Category <select id="category"><option value="">All</option><option>Kitchen</option><option>Home</option><option>Desk</option></select></label>
+    </div>
+    <ul id="products" class="list"></ul>
+    <p id="none" hidden>Nothing matches.</p>
+  </main>
+  <footer>Open every day, 9 to 18.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

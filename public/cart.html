@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart · Sample shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><strong>Sample shop</strong><nav><a href="/">Home</a><a href="products.html">Products</a><a href="cart.html" aria-current="page">Cart <span id="count"></span></a><a href="contact.html">Contact</a></nav></header>
+  <main>
+    <h1>Cart</h1>
+    <ul id="lines" class="list"></ul>
+    <p id="empty" hidden>Your cart is empty. <a href="products.html">Find something</a>.</p>
+    <p id="sum"></p>
+    <button id="order" hidden>Place order</button>
+    <p id="status" role="status"></p>
+  </main>
+  <footer>Open every day, 9 to 18.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
