@@ -5,10 +5,10 @@ import { pathToFileURL } from 'node:url'
 import { find, message, total } from './src/shop.js'
 
 const files = join(import.meta.dirname, 'public')
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript' }
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml' }
 
 const send = (res, status, body, type = 'application/json') => {
-  res.writeHead(status, { 'content-type': type })
+  res.writeHead(status, { 'content-type': type, 'x-content-type-options': 'nosniff' })
   res.end(type === 'application/json' ? JSON.stringify(body) : body)
 }
 

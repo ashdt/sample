@@ -1,10 +1,10 @@
 export const products = [
-  { id: 'mug', name: 'Stoneware mug', category: 'Kitchen', price: 120 },
-  { id: 'board', name: 'Oak cutting board', category: 'Kitchen', price: 340 },
-  { id: 'lamp', name: 'Desk lamp', category: 'Home', price: 450 },
-  { id: 'blanket', name: 'Wool blanket', category: 'Home', price: 690 },
-  { id: 'notebook', name: 'Linen notebook', category: 'Desk', price: 95 },
-  { id: 'pen', name: 'Brass pen', category: 'Desk', price: 210 },
+  { id: 'mug', name: 'Stoneware mug', category: 'Kitchen', price: 120, description: 'A sturdy stoneware mug for tea or coffee.' },
+  { id: 'board', name: 'Oak cutting board', category: 'Kitchen', price: 340, description: 'A solid oak board for bread, cheese and vegetables.' },
+  { id: 'lamp', name: 'Desk lamp', category: 'Home', price: 450, description: 'A small desk lamp with a warm, steady light.' },
+  { id: 'blanket', name: 'Wool blanket', category: 'Home', price: 690, description: 'A soft wool blanket, warm enough for the sofa or bed.' },
+  { id: 'notebook', name: 'Linen notebook', category: 'Desk', price: 95, description: 'A linen-bound notebook with lined pages.' },
+  { id: 'pen', name: 'Brass pen', category: 'Desk', price: 210, description: 'A brass pen that fits in a pocket.' },
 ]
 
 /** Products whose name holds the text, in one category or in all. */

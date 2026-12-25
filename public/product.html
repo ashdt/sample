@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product · Sample shop</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><strong>Sample shop</strong><nav><a href="/">Home</a><a href="products.html" aria-current="page">Products</a><a href="cart.html">Cart <span id="count"></span></a><a href="contact.html">Contact</a></nav></header>
+  <main>
+    <p><a href="products.html">Back to products</a></p>
+    <article id="detail" hidden>
+      <img id="picture" class="detail-picture" width="200" height="150" alt="">
+      <h1 id="name"></h1>
+      <p id="category"></p>
+      <p id="price"></p>
+      <p id="description"></p>
+      <p><button id="add">Add to cart</button></p>
+    </article>
+    <p id="none" hidden>Product not found.</p>
+  </main>
+  <footer>Open every day, 9 to 18.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
